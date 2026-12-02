@@ -1,0 +1,8 @@
+BeePocketBudget 3.5.0 — Static validation
+- JavaScript syntax: PASS (node --check app.js)
+- Existing storage key retained: PASS (beepocketbudget_transactions_v2)
+- Existing transaction schema unchanged: PASS (type, amount, category, date, note, id, createdAt)
+- Existing backup schemaVersion retained: PASS (1)
+- New export/report functions present: PASS (CSV export for filtered history and selected report period; print-ready report)
+- Service Worker cache version updated: PASS
+- Browser end-to-end testing: NOT RUN in this build environment; user should test on Windows, Android, and iPhone.

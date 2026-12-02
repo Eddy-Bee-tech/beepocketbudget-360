@@ -1,0 +1,19 @@
+BeePocketBudget 3.6.0 — Static validation
+วันที่ตรวจสอบ: 2 ธันวาคม 2569
+
+ผลการตรวจสอบ
+- app.js JavaScript syntax: PASS (node --check)
+- sw.js JavaScript syntax: PASS (node --check)
+- learning.js JavaScript syntax: PASS (node --check)
+- Existing storage key retained: PASS (beepocketbudget_transactions_v2)
+- Backup schemaVersion retained: PASS (1)
+- Service Worker precache asset paths: PASS (all listed files exist)
+- Cache namespace updated: PASS (beepocketbudget-public-v3-6-0-offline-r1)
+- Cache cleanup scoped to BeePocketBudget cache namespace: PASS
+
+ยังไม่ได้ทดสอบ
+- เปิดแอปแบบออฟไลน์หลังปิด Live Server
+- ทดสอบติดตั้ง/อัปเดต PWA จริงบน Windows และ iPhone
+- ทดสอบการทำงานในเบราว์เซอร์จริงหลัง Service Worker อัปเดต
+
+หมายเหตุ: ผล PASS ข้างต้นเป็นการตรวจสอบไฟล์และไวยากรณ์ ไม่ใช่ผลทดสอบ end-to-end บนอุปกรณ์ผู้ใช้
